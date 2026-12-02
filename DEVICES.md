@@ -876,6 +876,7 @@ the best option.
 - M604 quad wall switch
 - Makegood double power point (sold under AusElectronicsDirect, Cleverlife, Kogan, Ozsmartthings and other brands)
 - MakeGood double switch with timers and power monitoring on whole device
+- Mini 1 gang Wi-Fi relay switch module with wall switch type selection
 - Minoston 6 preset timer switch
 - Mirabella Genio smartplug with USB
 - Moes 3-gang switch
